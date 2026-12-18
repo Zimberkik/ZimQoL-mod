@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.zimberkik.zimqol.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "zimqol.refmap.json",
+  "mixins": [
+    "MixinItemStack"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

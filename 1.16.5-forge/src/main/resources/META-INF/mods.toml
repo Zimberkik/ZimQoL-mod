@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="zimqol"
+version="2.0"
+displayName="§e§lZim QoL"
+logoFile="qol.png"
+credits="Created by Zimberkik"
+authors="Zimberkik"
+description='''
+§l§6Zim QoL v2.0§r - Набор качественных улучшений для выживания и хардкора!
+
+§6🔥 Основные фичи:§r
+- §aСупер-прыжок (Super Jump)§r - на отдельную кнопку (настраивается), задержка 1 сек от спама!
+- §bБезопасное падение§r - урон от падения начинается только после 5 блоков!
+- §dУмный Авто-Тотем§r - мгновенно берет тотем из инвентаря при смертельном ударе.
+- §eСвап брони§r - надевай броню и элитры по ПКМ прямо из руки.
+- §cБожественное яблоко§r - дает полную сытость при съедении.
+- §7Fullbright и NoFog§r - быстрые переключатели на клавиши G и O.
+
+§8Создано с душой для своего цифрового мира.§r
+'''
+
+[[dependencies.zimqol]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.zimqol]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
